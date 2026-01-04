@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import { Vocabulary, Dialogue, LearningProgress } from '@/data/shanghaiDialect'
+import { Vocabulary, LearningProgress } from '@/data/shanghaiDialect'
 
 interface AppState {
   // 用户进度

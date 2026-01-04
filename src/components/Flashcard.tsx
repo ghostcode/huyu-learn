@@ -22,7 +22,7 @@ export function Flashcard({
   totalCount,
 }: FlashcardProps) {
   const [isFlipped, setIsFlipped] = useState(false)
-  const { progress, updateProgress, favorites, toggleFavorite } = useStore()
+  const { updateProgress, favorites, toggleFavorite } = useStore()
   const [showAnswer, setShowAnswer] = useState(false)
   const isSpeaking = tts.isActive()
 

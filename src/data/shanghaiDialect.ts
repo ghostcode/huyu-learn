@@ -182,7 +182,16 @@ export interface LearningProgress {
 }
 
 // 课程结构
-export const courses = [
+export interface Course {
+  id: string
+  title: string
+  description: string
+  level: 'beginner' | 'intermediate' | 'advanced'
+  vocabularyCount: number
+  estimatedTime: string
+}
+
+export const courses: Course[] = [
   {
     id: 'c1',
     title: '入门课程',

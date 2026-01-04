@@ -1,5 +1,5 @@
 import { Vocabulary } from '@/data/shanghaiDialect'
-import { Volume2, Heart } from 'lucide-react'
+import { Volume2 } from 'lucide-react'
 import { Card, CardContent } from './ui/Card'
 import { Button } from './ui/Button'
 import { useStore } from '@/store/useStore'
